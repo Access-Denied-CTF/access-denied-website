@@ -85,7 +85,7 @@ The competition contains 4 main phases and a sub-event for students to submit op
 ---
 
 <p align="center">
-  <sub>This competition is organized for students of Assiut STEM School.</sub>
+  <sub>This competition is organized for students of Assiut STEM School and we're planning to publish it as a public competition.</sub>
 </p>
 
 ---
