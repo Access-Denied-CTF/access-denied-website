@@ -57,7 +57,7 @@ A challenge being about security is not a free pass to attack real systems. The 
 
 If you experience or witness behavior that violates this Code of Conduct, please contact the Access Denied CTF organizing team privately:
 
-**Private reporting email: [REPLACE_WITH_A_MONITORED_TEAM_EMAIL_BEFORE_PUBLISHING]**
+**Private reporting email: mohamed.a.magdy.ahmed@gmail.com**
 
 You can also speak privately to a designated organizer during an official event. Please do not post sensitive reports, personal information, screenshots, or accusations in public GitHub issues.
 
